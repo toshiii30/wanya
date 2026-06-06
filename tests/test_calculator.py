@@ -25,3 +25,15 @@ def test_divide():
 def test_divide_by_zero():
     with pytest.raises(ValueError, match="Cannot divide by zero"):
         divide(5, 0)
+
+
+def test_add_floats():
+    assert add(0.1, 0.2) == pytest.approx(0.3)
+
+
+def test_multiply_by_zero():
+    assert multiply(100, 0) == 0
+
+
+def test_divide_negative():
+    assert divide(-10, 2) == -5.0
